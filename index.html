@@ -1,14 +1,81 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Under Development</title>
-    <style>
-      body { font-family: sans-serif; text-align: center; padding: 50px; }
-    </style>
-  </head>
-  <body>
-    <h1>🚧 New features & Content Coming Soon 🚧</h1>
-    <p>Adding more sample work and updates.</p>
-    <p>This site is under construction. Check back soon!</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenzie Academy Group Work</title>
+  <meta name="description" content="Weekly Java group projects and a Spring Boot capstone built by a Kenzie Academy software engineering cohort, 2023–2024.">
+  <meta name="theme-color" content="#F1F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121B1E" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="topbar" aria-label="Sections">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">Kenzie group work</a>
+      <ul class="nav-links">
+        <li><a href="#people">People</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="https://github.com/KyleGortych-Kenzie-Academy-Group-Work">GitHub</a></li>
+      </ul>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </nav>
+
+  <header class="hero wrap" id="top">
+    <h1>Kenzie Academy group work</h1>
+    <p class="lede">Every week our cohort split into small groups and built a Java project against a test suite. These are those projects, from August 2023 through the Spring Boot capstone in 2024, and the people who built them.</p>
+
+    <dl class="stats">
+      <div><dt>Weekly projects</dt><dd id="stat-projects">15</dd></div>
+      <div><dt>People</dt><dd id="stat-people">10</dd></div>
+      <div><dt>Weeks of coursework</dt><dd>26</dd></div>
+    </dl>
+
+    <div class="ruler" aria-label="Projects by course week">
+      <div class="ruler-track" id="ruler"></div>
+      <div class="ruler-scale"><span>Week 2, August 2023</span><span>Capstone, 2024</span></div>
+      <div class="ruler-tip" id="ruler-tip" role="status" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap section" id="people" aria-labelledby="people-h">
+      <div class="section-head">
+        <h2 id="people-h">The people</h2>
+        <p>Select someone to see the projects they committed to. Group sessions were collaborative, so many people worked on a project without being the one who pushed.</p>
+      </div>
+      <ul class="people" id="people-list"></ul>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-h">
+      <div class="section-head">
+        <h2 id="projects-h">The projects</h2>
+        <p>Each repo keeps a <code>main</code> branch with our work and an <code>original</code> branch with the starter code. Badges show the latest test run on GitHub Actions.</p>
+      </div>
+      <div class="filter-bar" id="filter-bar" hidden>
+        <span id="filter-label"></span>
+        <button type="button" class="btn-clear" id="filter-clear">Show all projects</button>
+      </div>
+      <ol class="projects" id="project-list"></ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Maintained by <a href="https://github.com/kylegortych">Kyle Gortych</a>.</p>
+      <p>Built with Java, Gradle, DynamoDB, Dagger, Mockito, Redis and Spring Boot.</p>
+      <a class="to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap">This page needs JavaScript to list the people and projects. You can browse them directly on <a href="https://github.com/KyleGortych-Kenzie-Academy-Group-Work">GitHub</a>.</p></noscript>
+</body>
 </html>
